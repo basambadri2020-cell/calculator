@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+    <p onclick="shownav()" class="p1">Sttings<i class="fas fa-table" ></i></p>
+        <nav class="nav">
+            <ul>
+                    <li onclick=" hidenav()" class="xx"><i class="fas fa-times" ></i> </li>
+                    <li onclick="light()" class="bl" >Light Mode</li>
+                    <li onclick="dark()" class="wi" >Dark Mode</li>
+            </ul>
+        </nav>
+        <div id="calculator">
+                <input id="display" >
+                <div id="keys">
+                        <button  onclick="appendToDisplay('+')">+</button>
+                        <button  onclick="appendToDisplay('7')">7</button>
+                        <button  onclick="appendToDisplay('8')">8</button>
+                        <button  onclick="appendToDisplay('9')">9</button>
+                        <button  onclick="appendToDisplay('-')">-</button>
+                        <button  onclick="appendToDisplay('4')">4</button>
+                        <button  onclick="appendToDisplay('5')">5</button>
+                        <button  onclick="appendToDisplay('6')">6</button>
+                        <button  onclick="appendToDisplay('*')"><i class="fas fa-times" style="font-size: 25px;"></i></button>
+                        <button  onclick="appendToDisplay('1')">1</button>
+                        <button  onclick="appendToDisplay('2')">2</button>
+                        <button  onclick="appendToDisplay('3')">3</button>
+                        <button  onclick="appendToDisplay('/')">/</button>
+                        <button  onclick="appendToDisplay('0')">0</button>
+                        <button  onclick="appendToDisplay('.')">.</button>
+                        <button class="bbb"  onclick="calculate()">=</button>
+                        <button onclick="clearDisplay()">C</button>
+                </div>
+        </div>
+
+    <script src="calc.js">
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding:18px ;
+}
+button{
+    width:65px ;
+    height:65px ;
+    padding:10px;
+    border-radius:50% ;
+    border: none;
+    font-size: 35px;
+    color: rgb(121, 219, 252);
+    background-color: rgb(24, 41, 41);
+}
+button:hover{
+    background-color: darkslategray;
+}
+#calculator{
+    border: solid 5px rgb(43, 43, 43);
+    max-width:350px ;
+    min-height: 600px;
+    
+    overflow: hidden;
+    background-color: rgb(41, 69, 161);
+    border-radius: 10px;
+    font-family: sans-serif;
+}
+#display{
+     color: rgb(253, 23, 23);
+    background-color: rgb(24, 41, 41);
+    width: 100%;
+    border: none;
+    height: 80px;
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+body{
+    background-color: #c0bfbf;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    margin: 0;
+    height: 100vh;
+    position: relative;
+}
+nav{
+   z-index: 8;
+    background-color: rgb(70, 70, 70);
+    display: none; 
+    position: absolute;
+    top:0;
+    left: 0;
+    color: #222;
+    font-size: 20px;
+    border: 2px solid black;
+    height: 200px;
+    border-radius: 10px;
+}
+nav li{
+    margin-bottom: 20px;
+}
+nav ul li{
+    list-style: none;
+}
+.p1{
+    font-size: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-bottom: 100px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 2px black;
+}
+nav .bl{
+   
+    padding: 5px;
+    border-radius: 5px;
+    background-color: beige;
+    color: black;
+}
+nav .wi{
+     background-color: black;
+    color: aqua;
+    padding: 5px;
+     border-radius: 5px;
+}
+nav .xx{
+     color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 1px black;
+}
+.bbb{
+    background-color: rgb(199, 20, 20) ;
+    color:black ;
+}
